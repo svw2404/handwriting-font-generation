@@ -1,0 +1,24 @@
+# Install a matching PyTorch / torchvision build for your CUDA or CPU setup first:
+# https://pytorch.org/get-started/locally/
+
+torch
+torchvision
+accelerate
+diffusers
+numpy
+Pillow
+opencv-python
+PyYAML
+pygame
+fonttools
+tqdm
+pandas
+odfpy
+openpyxl
+gdown
+kornia
+info-nce-pytorch
+tensorboard
+
+# Optional legacy/demo dependency
+gradio

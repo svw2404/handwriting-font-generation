@@ -1,0 +1,49 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Training / inference artifacts
+outputs/
+logs/
+runs/
+wandb/
+ckpt/
+data_examples/
+batches/
+packages/
+artifacts/
+tmp/
+*.log
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# Generated glyph assets
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tif
+*.tiff
+*.webp
+*.svg
+*.zip
+
+# Font binaries
+*.ttf
+*.otf
+*.woff
+*.woff2
+
+# Local external tools
+07_vectorization/potrace.exe
+
+.DS_Store
+Thumbs.db
